@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roy Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="#" class="logo">Roy</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="hero-tag">UTS IT Student · Software Engineer · AI Builder</p>
+      <h1 id="hero-title" class="hero-title">Hi, I'm <span class="hero-name">Roy</span></h1>
+      <p class="hero-lead">I build web apps, AI tools, and practical software that solves real problems.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">View work</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="about" class="section section-about">
+      <h2 class="section-title">About me</h2>
+      <p class="section-intro">
+        I'm a student developer focused on web development, AI, and software engineering.
+        I enjoy shipping systems that are useful, clear, and maintainable.
+      </p>
+    </section>
+
+    <section id="projects" class="section">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-sub">A few things I've built or contributed to.</p>
+      <div class="project-grid">
+        <article class="project-card">
+          <span class="project-card-label">AI</span>
+          <h3>AI Knowledge Assistant</h3>
+          <p>An AI system that summarises documents and conversations so you can find answers faster.</p>
+        </article>
+        <article class="project-card">
+          <span class="project-card-label">Data</span>
+          <h3>Movie Recommendation System</h3>
+          <p>A recommendation tool tailored for filmmakers and creative workflows.</p>
+        </article>
+        <article class="project-card">
+          <span class="project-card-label">Web</span>
+          <h3>WordPress Chatbot</h3>
+          <p>A chatbot integrated into a live site to help visitors get instant answers.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2 class="section-title">Skills</h2>
+      <ul class="skill-list" aria-label="Technical skills">
+        <li>Web Development</li>
+        <li>Python</li>
+        <li>C#</li>
+        <li>AI Projects</li>
+        <li>WordPress</li>
+        <li>AWS</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section section-contact">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-sub">Reach out for collaborations or opportunities.</p>
+      <ul class="contact-links">
+        <li>
+          <a href="mailto:royelbert20@gmail.com" class="contact-link">
+            <span class="contact-link-title">Email</span>
+            <span class="contact-link-value">royelbert20@gmail.com</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/royelbert2002" class="contact-link" target="_blank" rel="noopener noreferrer">
+            <span class="contact-link-title">GitHub</span>
+            <span class="contact-link-value">royelbert2002</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/roy-elbert-801417248/" class="contact-link" target="_blank" rel="noopener noreferrer">
+            <span class="contact-link-title">LinkedIn</span>
+            <span class="contact-link-value">https://www.linkedin.com/in/roy-elbert-801417248/</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Roy. Built with care.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
